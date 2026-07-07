@@ -30,6 +30,7 @@ npm run dev
 - CSS3
 
 ## Демо
-
+https://salenko-39.vercel.app
 
 ## Репозиторій
+https://github.com/vladislavworkmail1717-dev/salenko-39
